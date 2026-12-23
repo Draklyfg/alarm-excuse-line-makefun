@@ -1,9 +1,10 @@
 import os
 from pathlib import Path
 
+# The alarm pleads its case in a single line.
 ENTRY = (
-    "I rang at 7:00 inside your dream, where you got dressed and arrived "
-    "on time; waking you would have ruined your best performance."
+    "I did ring at 7:00 — inside your dream, where you got dressed, commuted, "
+    "and arrived early; waking you would have spoiled your only punctual performance."
 )
 
 
